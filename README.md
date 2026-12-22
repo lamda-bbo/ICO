@@ -144,7 +144,7 @@ If you find this code, pretrained models, or datasets useful in your research, p
 ```bibtex
 @article{gao2026ico,
   title   = {Adaptive Constrained Optimization for Neural Vehicle Routing},
-  author  = {Chengrui Gao and ... and Chao Qian},
+  author  = {Chengrui Gao and Haopu Shang and Ke Xue and Yuyang Jiang and Jixiang Lu and Weiyong Yang and Chao Qian},
   journal = {ACM Transactions on Evolutionary Learning and Optimization (TELO)},
   year    = {2026}
 }
