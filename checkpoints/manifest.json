@@ -1,0 +1,38 @@
+{
+  "TSPTW50": {
+    "method": "ICO (PID control)",
+    "path": "checkpoints/TSPTW50/ico_pid.pt",
+    "sha256": "b97f49f38b1fc8953486f3afc25d11058669cd990b744079553d626833823733",
+    "script": "scripts/test_tsptw50_pid.sh"
+  },
+  "TSPTW100": {
+    "method": "ICO (SG)",
+    "path": "checkpoints/TSPTW100/ico_sg.pt",
+    "sha256": "1ec8053138df61cece4651b1a6efe208b1c4c14aed5148f5336858f1d96dc8e8",
+    "script": "scripts/test_tsptw100_sg.sh"
+  },
+  "TSPDL50": {
+    "method": "ICO (SG)",
+    "path": "checkpoints/TSPDL50/ico_sg.pt",
+    "sha256": "fda2138ac1c8e14066d657b3239f083a97139f40556863672b57891cb9252e73",
+    "script": "scripts/test_tspdl50_sg.sh"
+  },
+  "TSPDL100": {
+    "method": "ICO (SG)",
+    "path": "checkpoints/TSPDL100/ico_sg.pt",
+    "sha256": "4f962e091634f0434f8f1dee15e10175f1b5a58de010994faa7b9e6702275a15",
+    "script": "scripts/test_tspdl100_sg.sh"
+  },
+  "CVRPTW50": {
+    "method": "ICO (PID control)",
+    "path": "checkpoints/CVRPTW50/ico_pid.pt",
+    "sha256": "0c11d3d566e7d0317c5179170178e579dea6461f7f8c838849834a0a04350331",
+    "script": "scripts/test_cvrptw50_pid.sh"
+  },
+  "CVRPTW100": {
+    "method": "ICO (PID control)",
+    "path": "checkpoints/CVRPTW100/ico_pid.pt",
+    "sha256": "0f6d4378e0c6742b8fae5b25e2884ed68a6e5bcc021c6576d9b484a2ee530620",
+    "script": "scripts/test_cvrptw100_pid.sh"
+  }
+}
