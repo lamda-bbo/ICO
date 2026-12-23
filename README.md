@@ -154,5 +154,4 @@ If you find this code, pretrained models, or datasets useful in your research, p
 
 ## 🙏 Acknowledgments
 
-- Our implementation builds upon [POMO](https://github.com/yd-kwon/POMO) and [PIP (Proactive Infeasibility Prevention)](https://github.com/jieyibi/PIP-constraint). We thank the authors for making their code publicly available.
-- This work was supported by the Science and Technology Project of the State Grid Corporation of China (Key Technologies Research for AI-Based Dispatch Optimization of New-Type Power Systems, SGNR0000KJJS2504969).
+Our implementation builds upon [POMO](https://github.com/yd-kwon/POMO) and [PIP (Proactive Infeasibility Prevention)](https://github.com/jieyibi/PIP-constraint). We thank the authors for making their code publicly available.
